@@ -98,7 +98,7 @@ export default async function handler(req, res) {
     return;
   }
 
-  const mcpServer = createOutlookServer({ iconUrl: `${getOrigin(req)}/icon.svg` });
+  const mcpServer = createOutlookServer({ origin: getOrigin(req) });
   const transport = new StreamableHTTPServerTransport({
     sessionIdGenerator: undefined,
   });

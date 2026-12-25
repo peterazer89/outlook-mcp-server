@@ -53,17 +53,22 @@ function wrap(handler) {
   };
 }
 
-export function createOutlookServer({ iconUrl = null } = {}) {
+export function createOutlookServer({ origin = null } = {}) {
   const server = new McpServer({
     name: "outlook-graph",
     title: "Microsoft Outlook",
-    version: "1.2.0",
+    version: "1.2.1",
     description: "Read, search, draft, send, and organize Microsoft Outlook mail and manage calendar events.",
-    ...(iconUrl
+    ...(origin
       ? {
           icons: [
             {
-              src: iconUrl,
+              src: `${origin}/icon.png`,
+              mimeType: "image/png",
+              sizes: ["128x128"],
+            },
+            {
+              src: `${origin}/icon.svg`,
               mimeType: "image/svg+xml",
               sizes: ["any"],
             },
