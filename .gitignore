@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+.tokens.json
+.config.json
+.device_code.json
+*.log

@@ -1,0 +1,16 @@
+{
+  "name": "outlook-mcp-server",
+  "version": "1.2.0",
+  "description": "Self-hosted Microsoft Outlook Mail & Calendar MCP server (Streamable HTTP + stdio) for Gemini, Antigravity, and MCP clients",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "start:http": "node http.mjs",
+    "auth": "node auth.mjs login"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  }
+}
